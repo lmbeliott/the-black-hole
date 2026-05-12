@@ -1,0 +1,18 @@
+# Build artifacts
+sim3d/build/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled shaders
+*.spv
+
+# OS
+.DS_Store
+Thumbs.db
